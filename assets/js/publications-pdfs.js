@@ -1,10 +1,9 @@
 /* Enable PDF icons only after the corresponding PDF is published on GitHub Pages. */
 (() => {
   const pdfByIndex = {
-    J02: "./assets/papers/swipt-af-noma-imperfect-sic.pdf",
-    J03: "./assets/papers/secrecy-eh-backscatter-long-short-packets.pdf",
-    C01: "./assets/papers/joint-snr-eh-lora-diversity.pdf",
-    J04: "./assets/papers/backscatter-copyright-protected-iot-manuscript.pdf"
+    J03: "./assets/papers/swipt-af-noma-imperfect-sic.pdf",
+    J04: "./assets/papers/secrecy-eh-backscatter-long-short-packets.pdf",
+    C01: "./assets/papers/joint-snr-eh-lora-diversity.pdf"
   };
 
   async function enablePdf(card) {
